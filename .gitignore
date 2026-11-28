@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+gradebook.db
+gradebook.db-shm
+gradebook.db-wal
